@@ -4,7 +4,7 @@ Catena Media has a demo application, which is publicly available for anyone to t
 
 To access it, please use the following link: [https://o2dhuo.csb.app/](https://o2dhuo.csb.app/)
 
-The demo application consists of two screens "Go links" & "Redirects". These screen are meant to store and manage our links that we use across our global websites. 
+The demo application consists of two screens "Go links" & "Redirects". These screen are meant to store and manage our links that we use across our global websites.
 
 ## Test Context
 Before, this application was only in charge of keeping track of the redirection of links (saving of two urls From/To).
@@ -58,14 +58,15 @@ This go link creation form should be able to create a go link and a redirect whe
       - Should be highlighted as primary button
       - Should be positioned to the right of the popup next to the "Save & Add Another" button
       - When clicked should submit the form, saving the go link & closing the popup it if no errors are found
-      - Once popup is closes list should be updated with the new values (2)
+      - Once popup is closes list should be updated with the new values (2, 3)
     - Save & Add another
       - Should behave the same as "Save" button, just that it clears the form and keeps the popup opened once a golink is created
 
-> 1 - Dynamic meaning that this data is user generated
+> 1 - Dynamic meaning that you should consider this data as user generated 
 > 
-> 2 - A random go link url (25 char) & unique track ID(8 char) should be attributed on save of a go link
-> 2 - A redirect needs to be created as well linking the go link url to the affiliate link url
+> 2 - A random go link url (25 char) & unique track ID(8 char) should be attributed on save of a go link.
+> 
+> 3 - Note that a redirection needs to be created as well from the go link url to the affiliate link url
 
 ## Create Test Plan
 
@@ -78,7 +79,7 @@ Please report any bugs found in a separate file [BUGS.md](./BUGS.md)
 
 ## Scope
 - You don't need to test API related stuff (doesn't exist for this test :p)
-- You don't need to test responsiveness or mobile devices 
+- You don't need to test responsiveness or mobile devices
 - Please also ignore the Reset Environment button as its there for your/our ease
 - For simplicity of the task, you may consider that only Google Chrome browser is supported
 - Use any tools/tech you like
