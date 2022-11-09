@@ -16,9 +16,9 @@ Now Business tasked our team to overhaul this simple process and add the generat
 ## User Story
 Users should not be able to use the redirects screen to create redirects anymore.
 
-Users will now create have to go through the go link screen & create a go link instead.
+Instead users will now have to go through the go link screen & create a go link instead.
 
-This go link creation form should be able to create a go link and a redirect when submitted.
+This go link creation form should be able to create a go link and a redirect when submitted (linking both of them in the process).
 
 ## UI Requirements
 - App
