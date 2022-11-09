@@ -9,7 +9,7 @@ The demo application consists of two screens "Go links" & "Redirects". These scr
 ## Test Context
 Before, this application was only in charge of keeping track of the redirection of our links (what link goes where like: /go/example => http://netrefer.com/1234).
 
-Users in this application only used to have redirects screen and only operated by saving a "go link" (generated elsewhere) and a affiliate link url.
+Users in this application only used to have redirects screen and only operated by storing a "go link" (generated elsewhere) and a affiliate link url.
 
 Now Business tasked our team to overhaul this simple process and add the generation of a go link within it (becoming something like [tinyurl](https://tinyurl.com/) or [short.io](https://short.io/)).
 
