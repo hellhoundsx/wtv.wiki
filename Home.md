@@ -73,12 +73,13 @@ This go link creation form should be able to create a go link and a redirect whe
 
 Please describe the approach you would use to test this application and write a test plan.
 
-> You can decide how you will deliver the Plan
+> You can decide how you will write/deliver the Plan
 
 ## Bug finding
-Please report any bugs found in a separate file [BUGS.md](./BUGS.md)
+Please report any bugs found in a separate file like "BUGS.md" or another format you might like.
 
 ## Scope
+- You can & should report any bug, usability issue or consideration you might find within this tool.
 - You don't need to test API related stuff (doesn't exist for this test :p)
 - You don't need to test responsiveness or mobile devices
 - Please also ignore the Reset Environment button as its there for your/our ease
