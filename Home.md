@@ -64,7 +64,8 @@ This go link creation form should be able to create a go link and a redirect whe
 
 > 1 - Dynamic meaning that this data is user generated
 > 
-> 2 - A random go link url should be attributed on save & a track ID
+> 2 - A random go link url (25 char) & unique track ID(8 char) should be attributed on save of a go link
+> 2 - A redirect needs to be created as well linking the go link url to the affiliate link url
 
 ## Create Test Plan
 
