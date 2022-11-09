@@ -50,6 +50,7 @@ This go link creation form should be able to create a go link and a redirect whe
     - Source field - should show a list of Sources (dynamic)
     - Area field - should show a list of Areas (dynamic)
     - Affiliate link url field - should show a list of Sources (dynamic)
+  - All fields should be mandatory 
   - Buttons
     - Reset button
       - Should be aligned to the left and distanced from the other main buttons
