@@ -78,7 +78,7 @@ Please report any bugs found in a separate file [BUGS.md](./BUGS.md)
 ## Scope
 - You don't need to test API related stuff (doesn't exist for this test :p)
 - You don't need to test responsiveness or mobile devices 
-- Please also ignore the Reset Environment button as its there for you/our ease
+- Please also ignore the Reset Environment button as its there for your/our ease
 - For simplicity of the task, you may consider that only Google Chrome browser is supported
 - Use any tools/tech you like
 
