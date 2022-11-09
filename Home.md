@@ -7,7 +7,7 @@ To access it, please use the following link: [https://o2dhuo.csb.app/](https://o
 The demo application consists of two screens "Go links" & "Redirects". These screen are meant to store and manage our links that we use across our global websites.
 
 ## Test Context
-Before, this application was only in charge of keeping track of the redirection of links (saving of two urls From/To).
+Before, this application was only in charge of keeping track of the redirection of our links (what link goes where like: /go/example => http://netrefer.com/1234).
 
 Users in this application only used to have redirects screen and only operated by saving a "go link" (generated elsewhere) and a affiliate link url.
 
